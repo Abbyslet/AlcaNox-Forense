@@ -814,3 +814,37 @@ html, body { background: #000; color: var(--forensic-paper); }
   .footer-cloud-grid { grid-template-columns: 1fr; }
   .footer-cloud-bottom { align-items: flex-start; flex-direction: column; gap: 8px; padding: 17px 0; }
 }
+
+
+/* El encabezado del subdominio conserva las medidas del inicio oficial. */
+@media (min-width: 1061px) {
+  body .site-shell > .site-header { box-sizing: border-box; height: 68px; min-height: 68px; padding: 12px clamp(18px, 4%, 64px); }
+  body .site-shell > .site-header .header-inner { box-sizing: border-box; width: min(100%, 1380px); height: 44px; min-height: 44px; margin: 0 auto; padding: 0; }
+  body .site-shell > .site-header .brand { flex: 0 0 104.1484px; width: 104.1484px; }
+  body .site-shell > .site-header .brand-name { flex: 0 0 57.1484px; width: 57.1484px; font-size: 9.504px; letter-spacing: 1.33056px; }
+  body .site-shell > .site-header .primary-nav { flex: 0 0 793.0625px; width: 793.0625px; gap: 19px; margin: 0 25.3px 0 auto; }
+  body .site-shell > .site-header .primary-nav a { display: inline-flex; height: 32px; min-height: 32px; align-items: center; box-sizing: border-box; flex: 0 0 auto; padding: 9px 10px; font-size: 8.784px; letter-spacing: 0.70272px; line-height: 1; }
+  body .site-shell > .site-header .primary-nav a:nth-child(1) { width: 52.5781px; }
+  body .site-shell > .site-header .primary-nav a:nth-child(2) { width: 143.6016px; }
+  body .site-shell > .site-header .primary-nav a:nth-child(3) { width: 120.2188px; }
+  body .site-shell > .site-header .primary-nav a:nth-child(4) { width: 114.0547px; }
+  body .site-shell > .site-header .primary-nav a:nth-child(5) { width: 67.5156px; }
+  body .site-shell > .site-header .primary-nav a:nth-child(6) { width: 64.2734px; }
+  body .site-shell > .site-header .primary-nav a:nth-child(7) { width: 116.8203px; }
+  body .site-shell > .site-header .language-switcher { flex: 0 0 34.7188px; width: 34.7188px; font-size: 8.352px; letter-spacing: 0.66816px; line-height: 8.352px; }
+  body .site-shell > .site-header .language-switcher a, body .site-shell > .site-header .language-switcher > span { font-size: 8.352px; font-weight: 510; letter-spacing: -0.183744px; line-height: 8.352px; }
+  body .site-shell > .site-header .header-cta { box-sizing: border-box; flex: 0 0 102.7969px; width: 102.7969px; min-height: 34px; font-size: 8.64px; letter-spacing: 0.7776px; line-height: 8.64px; transform: none; transition: none; }
+  body .site-shell > .site-header .header-cta > span { font-size: 8.64px; font-weight: 510; letter-spacing: -0.19008px; line-height: 8.64px; }
+  body .site-shell > .site-header .header-cta b { font-size: 14.112px; letter-spacing: 0.7776px; line-height: 8.4672px; }
+}
+@media (max-width: 1060px) {
+  body .site-shell > .site-header .primary-nav a { padding: 14px 12px; font-size: 0.62rem; }
+  body .site-shell > .site-header .primary-nav .mobile-contact { display: none; }
+  body .site-shell > .site-header .header-cta { display: inline-flex; order: 1; flex: 0 0 auto; gap: 7px; margin-left: auto; padding: 10px 12px 10px 13px; font-size: 0.56rem; white-space: nowrap; }
+  body .site-shell > .site-header .menu-toggle { order: 2; margin-left: 8px; }
+  body .site-shell > .site-header .header-cta b { font-size: 0.86rem; }
+}
+@media (max-width: 360px) {
+  body .site-shell > .site-header .header-cta { gap: 5px; padding: 9px 9px 9px 10px; font-size: 0.52rem; }
+  body .site-shell > .site-header .menu-toggle { margin-left: 6px; }
+}
