@@ -848,3 +848,11 @@ html, body { background: #000; color: var(--forensic-paper); }
   body .site-shell > .site-header .header-cta { gap: 5px; padding: 9px 9px 9px 10px; font-size: 0.52rem; }
   body .site-shell > .site-header .menu-toggle { margin-left: 6px; }
 }
+
+
+/* Hide the mobile contact item in the desktop navigation. */
+@media (min-width: 1061px) {
+  body .site-shell > .site-header .primary-nav .mobile-contact {
+    display: none;
+  }
+}
